@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Remove image backgrounds with AI - Fast, free, and high quality">
+    <title>Background Remover - AI Powered</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 16L8.586 11.414C9.367 10.633 10.633 10.633 11.414 11.414L16 16M14 14L15.586 12.414C16.367 11.633 17.633 11.633 18.414 12.414L20 14M14 8H14.01M6 20H18C19.105 20 20 19.105 20 18V6C20 4.895 19.105 4 18 4H6C4.895 4 4 4.895 4 6V18C4 19.105 4.895 20 6 20Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <h1>Background Remover</h1>
+            </div>
+            <p class="subtitle">AI-powered background removal • No quality loss</p>
+        </header>
+
+        <main class="main">
+            <!-- Upload Section -->
+            <section id="uploadSection" class="upload-section">
+                <div class="upload-card">
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                    <div id="dropZone" class="drop-zone">
+                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 10L12 15L17 10M12 15V3M5 20H19C20.105 20 21 19.105 21 18V12C21 10.895 20.105 10 19 10H17M7 10H5C3.895 10 3 10.895 3 12V18C3 19.105 3.895 20 5 20Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h2>Drop your image here</h2>
+                        <p>or click to browse</p>
+                        <span class="file-types">Supports JPG, PNG, WebP</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Processing Section -->
+            <section id="processingSection" class="processing-section hidden">
+                <div class="processing-card">
+                    <div class="spinner"></div>
+                    <h3>Removing background...</h3>
+                    <p>This may take a few moments</p>
+                </div>
+            </section>
+
+            <!-- Result Section -->
+            <section id="resultSection" class="result-section hidden">
+                <div class="result-grid">
+                    <div class="image-card">
+                        <h3>Original</h3>
+                        <div class="image-container">
+                            <img id="originalImage" alt="Original image">
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <h3>Background Removed</h3>
+                        <div class="image-container checkered">
+                            <img id="processedImage" alt="Processed image">
+                        </div>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button id="downloadBtn" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 10L12 15L17 10M12 15V3M5 21H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Download Image
+                    </button>
+                    <button id="newImageBtn" class="btn btn-secondary">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4V9H9M20 20V15H15M20 9C19.5 6.86 18.29 5.08 16.59 3.85C14.89 2.62 12.86 2 10.76 2.12C8.66 2.24 6.67 3.08 5.13 4.48C3.59 5.88 2.57 7.77 2.24 9.84M4 15C4.5 17.14 5.71 18.92 7.41 20.15C9.11 21.38 11.14 22 13.24 21.88C15.34 21.76 17.33 20.92 18.87 19.52C20.41 18.12 21.43 16.23 21.76 14.16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        New Image
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Powered by AI • All processing happens in your browser</p>
+        </footer>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
